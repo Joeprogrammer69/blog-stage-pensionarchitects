@@ -47,6 +47,12 @@
     "title": "Eindelijk! Het chatbot antwoord streamt nu correct in de chat, het probleem lag dat ik het verkeerde profiel gebruikte om naar sns te sturen, het profiel van mijn werkeleijke account verschilde met het genee dat ik terugkreeg in de logs, dus door een Iam account aan te maken en in de env variabele te zetten werkte het wel, ook een index toegevoegd die de juiste volgorde van chunks doorstuurt. Daarna aan citations gewerkt, dat ze relevant waren en de ui aangepast. Verder nog kleinere dingen op het einde vand e week zoals een loading indicator en wat bugfixes. Deze week was helemaal verschillend met vorige week, terwijl ik vorige week veel vast zat en dus niet veel klaar kreeg was dat deze week andersom. Dat geeft wel een motivatieboost.  ",
     "text": "wins",
     "date": "2026-11-09"
+  },
+   {
+    "id": 8,
+    "title": "De week gestart met hier en daar nog aan de citations nog te verbeteren en daarna alles van de voorbije weken te documenteren zodat collega's ook kunnen zien wat ik heb gemaakt. Dit leek makkelijk te zijn , maar moest er over nadenken hoe ik het zou noteren, aangezien ik dit aan bedrijfsnormen moet doen wat toch anders is dan voor de school. Ook al een beetje aan de escalatie gewerkt , wat inhoud dat als de chatbot niet meer kan helpen met de vraag van de gebruiker dat die overschakelt naar een mens. Hiervoor heb ik al de database files voor aangemaakt aangezien dit een nieuwe tabel nodig heeft. Het valt mij wel op tegenover school dat je zelfs voor een tabel veel moet bijcoderen. Hier zal ik dus nog even mee bezig zijn. Voor de rest was deze week rustig en is er niet veel extra gebeurd.  ",
+    "text": "wins",
+    "date": "2026-11-16"
   }
   
   
