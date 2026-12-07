@@ -48,12 +48,25 @@
     "text": "wins",
     "date": "2026-11-09"
   },
-   {
+  {
     "id": 8,
     "title": "De week gestart met hier en daar nog aan de citations nog te verbeteren en daarna alles van de voorbije weken te documenteren zodat collega's ook kunnen zien wat ik heb gemaakt. Dit leek makkelijk te zijn , maar moest er over nadenken hoe ik het zou noteren, aangezien ik dit aan bedrijfsnormen moet doen wat toch anders is dan voor de school. Ook al een beetje aan de escalatie gewerkt , wat inhoud dat als de chatbot niet meer kan helpen met de vraag van de gebruiker dat die overschakelt naar een mens. Hiervoor heb ik al de database files voor aangemaakt aangezien dit een nieuwe tabel nodig heeft. Het valt mij wel op tegenover school dat je zelfs voor een tabel veel moet bijcoderen. Hier zal ik dus nog even mee bezig zijn. Voor de rest was deze week rustig en is er niet veel extra gebeurd.  ",
     "text": "wins",
     "date": "2026-11-16"
+  },
+   {
+    "id": 9,
+    "title": "Vooral aan een ticket gefocused en voor de rest is er niet iets bijgekomen, begin van de week was het model ervan maken, repository, testen etc. Daarna was het tijd om dit echt te programmeren, dit ging best wel vlot. Het deel van de email verificatie was iets moeilijker omdat ik nu bij elk bericht een sentinel call krijg maar dat is voor volgende week om te fixen.   ",
+    "text": "wins",
+    "date": "2026-11-23"
+  },
+   {
+    "id": 10,
+    "title": "Deze week aan de koala gewerkt, de visuele mascotte die de chatbot moet voorstellen. In plaats van dat de gebruiker een chatwolk klikt , moet die nu op de mascotte klikken. Dit was niet zo moeilijk omdat ik al bestaande code van de wireframe kreeg. Ik geef hier dan ook toe dat ik aan ai gevraagd heb om die typescript in javascript code te zetten die ddd is zodat die in onze code past en zelf nog gelinkt aan de chat. Verder moest ik nog een handover aanpassing doen, dat er niet een hele nieuwe object wordt aangemaakt voor een handover, maar dat de handover in het model van de conversatie zit, wat meer ddd is. Voor de rest wat errors gefixt en gedocumenteerd voor mezelf.",
+    "text": "lessons learned ",
+    "date": "2026-11-30"
   }
+  
   
   
 ]
