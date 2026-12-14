@@ -65,6 +65,12 @@
     "title": "Deze week aan de koala gewerkt, de visuele mascotte die de chatbot moet voorstellen. In plaats van dat de gebruiker een chatwolk klikt , moet die nu op de mascotte klikken. Dit was niet zo moeilijk omdat ik al bestaande code van de wireframe kreeg. Ik geef hier dan ook toe dat ik aan ai gevraagd heb om die typescript in javascript code te zetten die ddd is zodat die in onze code past en zelf nog gelinkt aan de chat. Verder moest ik nog een handover aanpassing doen, dat er niet een hele nieuwe object wordt aangemaakt voor een handover, maar dat de handover in het model van de conversatie zit, wat meer ddd is. Voor de rest wat errors gefixt en gedocumenteerd voor mezelf.",
     "text": "lessons learned ",
     "date": "2026-11-30"
+  },
+  {
+    "id": 11,
+    "title": "Verder de laatste paar details afgewerkt van de koala en wat bufixes gedaan waarbij ineens niet relevante vragen gewoon beantwoordt werden. Iets waar ik lastig vind is dat ik al weken lang op reviews van mijn tickets wacht en daardoor van de ene ticket naar de andere ticket spring vanaf ik er feedback voor krijg of om iets te doen en dan moet ik vaak switchen van stash en dan moet ik soms de snapshots veranderen wat wel wat tijd kost als je alles op telt plus dan ook nog eens nadenken over wat er op de huidige stash dan al klaar is. Verder nog een enum gemaakt die moet instellen of de koala aanstaat op plan niveau. Daarna aan zelf voorgestelde security leaks beginnen gewerkt waarbij ik bv max lengte vraag instel en de rate limiting.  Verder moest ik nog eens iets aanpassen aan de escalatie code voor ddd te zijn, een week van veel dingen tegelijk wat de week best zwaar maakte maar ik heb het hier nog steeds naar mijn zin. ",
+    "text": "lessons learned ",
+    "date": "2026-12-06"
   }
   
   
