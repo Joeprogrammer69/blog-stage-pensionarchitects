@@ -71,6 +71,12 @@
     "title": "Verder de laatste paar details afgewerkt van de koala en wat bufixes gedaan waarbij ineens niet relevante vragen gewoon beantwoordt werden. Iets waar ik lastig vind is dat ik al weken lang op reviews van mijn tickets wacht en daardoor van de ene ticket naar de andere ticket spring vanaf ik er feedback voor krijg of om iets te doen en dan moet ik vaak switchen van stash en dan moet ik soms de snapshots veranderen wat wel wat tijd kost als je alles op telt plus dan ook nog eens nadenken over wat er op de huidige stash dan al klaar is. Verder nog een enum gemaakt die moet instellen of de koala aanstaat op plan niveau. Daarna aan zelf voorgestelde security leaks beginnen gewerkt waarbij ik bv max lengte vraag instel en de rate limiting.  Verder moest ik nog eens iets aanpassen aan de escalatie code voor ddd te zijn, een week van veel dingen tegelijk wat de week best zwaar maakte maar ik heb het hier nog steeds naar mijn zin. ",
     "text": "lessons learned ",
     "date": "2026-12-06"
+  },
+  {
+    "id": 12,
+    "title": "Een week van feedback toepassen, veel van de tickets waaraan ik werk kregen feedback en ik ben dus bezig geweest met deze aan te passen, de escalatie aanpassingen van vorige weeek moest ik nog aan verder werken en buiten dat moest ik nog tal van dingen aan de frontend afwerken maar over het algemeen was het heel goed. Ik had wel deze week veel last van errors bij branches switchen en stashes te poppen, maar er werd al tegen mij gezegd dat de situatie wat ongemakkelijk is dus het is normaal dat ik hier mee een beetje tijd heb verloren. Verder heb ik nog rate limiting gedaan, een gebruiker mag niet de chat flooden met teveel vragen en te lange vragen. Over het algemeen is dit af maar kan nog verder gecontroleerd worden.  ",
+    "text": "lessons learned ",
+    "date": "2026-12-13"
   }
   
   
